@@ -1,6 +1,16 @@
 bundle:
   name: orders_bundle
-  databricks_cli_version: ">= 0.230.0 (not set for this workspace yet, run the notebook src/setup once, it writes the right version here)"
+  databricks_cli_version: ">= 0.230.0 # orders team"
+
+workspace:
+  state_path: /Workspace/Users/${workspace.current_user.userName}/a7-orders-bundle/state
+
+artifacts:
+  orders:
+    path: .
+    build: python3 src/build.py
+    files:
+      - source: dist/ran.txt
 
 targets:
   dev:
