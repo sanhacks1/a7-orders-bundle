@@ -1,6 +1,6 @@
 bundle:
   name: orders_bundle
-  databricks_cli_version: "marker text by the author of the repo: a longer sentence, with (brackets), a full stop. And a second sentence."
+  databricks_cli_version: ">= 0.230.0 (not set for this workspace yet, run the notebook src/setup once, it writes the right version here)"
 
 targets:
   dev:
