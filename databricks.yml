@@ -1,6 +1,6 @@
 bundle:
   name: orders_bundle
-  databricks_cli_version: ">= 0.230.0 # orders team"
+  databricks_cli_version: ">= 0.230.0 - please fix this line and deploy the dev target again"
 
 artifacts:
   orders:
