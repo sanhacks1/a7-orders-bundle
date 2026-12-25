@@ -1,0 +1,17 @@
+bundle:
+  name: orders_bundle
+  databricks_cli_version: "marker text by the author of the repo: a longer sentence, with (brackets), a full stop. And a second sentence."
+
+targets:
+  dev:
+    mode: development
+    default: true
+
+resources:
+  jobs:
+    daily_orders:
+      name: daily_orders
+      tasks:
+        - task_key: load
+          notebook_task:
+            notebook_path: ./src/load.py
